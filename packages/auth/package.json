@@ -28,7 +28,7 @@
   },
   "dependencies": {
     "@clerk/backend": "3.15.0",
-    "@workos-inc/node": "^10.9.0",
+    "@workos-inc/node": "^12.4.0",
     "jose": "^6.2.7"
   },
   "files": [
