@@ -34,7 +34,7 @@
     "@vercel/functions": "^3.7.6",
     "graphile-worker": "0.16.6",
     "@vercel/otel": "2.3.0",
-    "next": "^15.5.29",
+    "next": "^16.4.6",
     "pg": "^8.13.0",
     "rate-limiter-flexible": "11.4.1",
     "react": "^19.2.8",
