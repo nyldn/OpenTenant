@@ -24,15 +24,15 @@
   },
   "dependencies": {
     "@opentenant/auth": "workspace:*",
-    "better-auth": "1.7.21",
-    "@better-auth/sso": "1.7.21",
-    "@better-auth/scim": "1.7.21",
-    "pg": "8.16.3",
+    "better-auth": "1.7.28",
+    "@better-auth/sso": "1.7.28",
+    "@better-auth/scim": "1.7.28",
+    "pg": "8.23.1",
     "@opentenant/notifications": "workspace:*"
   },
   "devDependencies": {
     "@opentenant/database": "workspace:*",
-    "@types/pg": "8.20.4",
+    "@types/pg": "8.23.1",
     "typescript": "5.9.3",
     "vitest": "4.1.12",
     "vite": "7.3.7"

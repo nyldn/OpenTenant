@@ -34,24 +34,24 @@
   },
   "dependencies": {
     "@opentenant/platform-core": "workspace:*",
-    "@base-ui/react": "^1.5.0",
+    "@base-ui/react": "^1.9.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
-    "lucide-react": "^1.28.0",
+    "lucide-react": "^1.82.0",
     "next-themes": "^0.4.6",
-    "radix-ui": "^1.6.7",
-    "recharts": "3.10.1",
-    "sonner": "^2.0.7",
-    "tailwind-merge": "^3.6.0"
+    "radix-ui": "^1.8.1",
+    "recharts": "3.11.1",
+    "sonner": "^2.0.8",
+    "tailwind-merge": "^3.7.1"
   },
   "peerDependencies": {
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
   "devDependencies": {
-    "@types/react": "^19.2.18",
-    "@types/react-dom": "^19.2.4",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
     "typescript": "^5.7.0",
     "vitest": "^3.0.0"
   },
