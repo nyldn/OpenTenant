@@ -38,7 +38,7 @@
   "devDependencies": {
     "@types/pg": "^8.20.3",
     "typescript": "^5.7.0",
-    "vitest": "^3.0.0",
+    "vitest": "^5.1.2",
     "vite-node": "3.2.4"
   },
   "dependencies": {
