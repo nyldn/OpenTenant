@@ -28,7 +28,7 @@
     "dev": "tsdown --watch --no-clean"
   },
   "devDependencies": {
-    "typescript": "^5.7.0",
+    "typescript": "^6.0.3",
     "vitest": "^3.0.0",
     "@types/pg": "8.20.4",
     "@opentenant/brain": "workspace:*",
