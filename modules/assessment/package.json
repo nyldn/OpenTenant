@@ -33,12 +33,12 @@
     "dev": "tsdown --watch --no-clean"
   },
   "devDependencies": {
-    "@types/node": "^22.10.0",
+    "@types/node": "^22.20.7",
     "@types/pdfmake": "^0.2.9",
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.4",
-    "@types/react-test-renderer": "19.1.0",
-    "react-test-renderer": "19.2.8",
+    "@types/react-test-renderer": "19.3.1",
+    "react-test-renderer": "19.3.1",
     "typescript": "^5.7.0",
     "vitest": "^3.0.0"
   },
