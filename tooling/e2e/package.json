@@ -11,8 +11,8 @@
     "test": "node --test safety.test.mjs audit/compare.test.mjs"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.11.0",
-    "@playwright/test": "1.61.1",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "1.65.2",
     "@types/pg": "^8.20.3",
     "next": "15.5.29",
     "pg": "^8.13.0",
