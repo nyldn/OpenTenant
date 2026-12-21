@@ -27,9 +27,9 @@
     "vitest": "^3.0.0"
   },
   "dependencies": {
-    "@clerk/backend": "3.15.0",
+    "@clerk/backend": "3.40.0",
     "@workos-inc/node": "^10.9.0",
-    "jose": "^6.2.7"
+    "jose": "^6.3.1"
   },
   "files": [
     "dist",
