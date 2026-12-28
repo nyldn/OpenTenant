@@ -18,10 +18,10 @@
     "dev": "tsdown --watch --no-clean"
   },
   "dependencies": {
-    "pg": "8.22.0"
+    "pg": "8.23.1"
   },
   "devDependencies": {
-    "@types/pg": "8.20.4",
+    "@types/pg": "8.23.1",
     "typescript": "5.9.3",
     "vitest": "3.2.6"
   },
