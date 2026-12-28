@@ -30,7 +30,7 @@
   "devDependencies": {
     "typescript": "^5.7.0",
     "vitest": "^3.0.0",
-    "@types/pg": "8.20.4",
+    "@types/pg": "8.23.1",
     "@opentenant/brain": "workspace:*",
     "@opentenant/migrations": "workspace:*"
   },

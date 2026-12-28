@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@opentenant/module-sdk": "workspace:*",
-    "@openfga/sdk": "0.9.7"
+    "@openfga/sdk": "0.9.8"
   },
   "devDependencies": {
     "@types/node": "22.20.1",
